@@ -38,4 +38,6 @@ This error doesn't show up if you're using API level 18 (Jelly Bean) or higher. 
 
 See the [snippet](https://gist.github.com/Ricalo/03d9dee372fbb89d59b1) on gist.
 
+Want to see an example of how to use this? See the [ConnectActivity](https://github.com/OfficeDev/O365-Android-Connect/blob/master/app/src/main/java/com/microsoft/office365/connect/ConnectActivity.java) in the O365-Android-Connect sample.
+
 Hope this helps you to support more devices in your Office 365 apps for Android!
