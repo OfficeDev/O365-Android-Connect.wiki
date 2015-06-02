@@ -6,7 +6,7 @@ The Connect sample tasks include:
 
 The sample provides the code required to display the Office 365 sign in page if there are no tokens available already in the local cache. The sample uses the Azure Active Directory Library for Android to manage the tokens required for the app to use Office 365 services.
 
-For more details, check the [AuthenticationController class](https://github.com/OfficeDev/O365-Android-Connect/blob/master/O365-Android-Connect/app/src/main/java/com/microsoft/office365/connect/AuthenticationController.java).
+For more details, check the [AuthenticationManager class](https://github.com/OfficeDev/O365-Android-Connect/blob/master/app/src/main/java/com/microsoft/office365/connect/AuthenticationManager.java).
 
 **Discover service**
  
