@@ -2,9 +2,9 @@ The goal of the Office 365 Connect sample for Android is to help you get your ap
 
 The main steps that you have to take to get your app connected are: 
 
-# Copy gradle dependencies #
+## Copy gradle dependencies ##
 
-Copy the following line to the **build.gradle** file of your app module.
+Copy the following line to the [build.gradle](https://github.com/OfficeDev/O365-Android-Connect/blob/master/app/build.gradle) file of your app module.
 
 	// Azure Active Directory Library
 	compile 'com.microsoft.aad', name: 'adal', version: '1.1.2'
@@ -25,18 +25,18 @@ Include the Office 365 libraries that your app requires.
 	// choose the SharePoint services
     compile group: 'com.microsoft.services', name: 'sharepoint-services', version: '0.13.0'   
 
-# Request permissions in the app manifest #
+## Request permissions in the app manifest ##
 
-Your app requires the following permissions to use Office 365 client library. Copy these lines to the app manifest in your app module.
+Your app requires the following permissions to use Office 365 client library. Copy these lines to the [app manifest](https://github.com/OfficeDev/O365-Android-Connect/blob/master/app/src/main/AndroidManifest.xml) in your app module.
 
 	<!-- Required to connect to Office 365 -->
     <uses-permission android:name="android.permission.INTERNET" />
     <!-- Required to use Outlook and SharePoint services -->
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 
-# Create a Constants interface #
+## Create a Constants interface ##
 
-The Connect sample relies on a Java interface to store and retrieve information required to connect to Office 365. Create a Constants.java file with the following code:
+The Connect sample relies on a Java interface to store and retrieve information required to connect to Office 365. Create a [Constants.java](https://github.com/OfficeDev/O365-Android-Connect/blob/master/app/src/main/java/com/microsoft/office365/connect/Constants.java) file with the following code:
 
 	interface Constants {
     	public static final String AUTHORITY_URL = "https://login.microsoftonline.com/common";
@@ -51,7 +51,7 @@ The Connect sample relies on a Java interface to store and retrieve information 
 Make sure to update the CLIENT_ID and REDIRECT_URI variables with the values from your Azure app registration.
 
 
-# Copy the AuthenticationManager class to your project #
+## Copy the AuthenticationManager class to your project ##
 
 Copy the [AuthenticationManager](https://github.com/OfficeDev/O365-Android-Connect/blob/master/app/src/main/java/com/microsoft/office365/connect/AuthenticationManager.java "AuthenticationManager") class to your project. Make sure to update the namespace in the class to match your app module namespace.
 
@@ -73,7 +73,7 @@ Now you can use some code similar to the [ConnectActivity](https://github.com/Of
                 }
             });
 
-# Implement the `onActivityResult` method #
+## Implement the `onActivityResult` method ##
 
 In the activity where you want to connect to Office 365, implement the onActivityResult method. Here is some example code:
 
@@ -87,7 +87,7 @@ In the activity where you want to connect to Office 365, implement the onActivit
                 .onActivityResult(requestCode, resultCode, data);
     }
 
-# Get the discovery info for the service that you want to access #
+## Get the discovery info for the service that you want to access ##
 
 Copy the [DiscoveryController](https://github.com/OfficeDev/O365-Android-Connect/blob/master/app/src/main/java/com/microsoft/office365/connect/DiscoveryController.java "DiscoveryController") class to your app module. Make sure to update the namespace to that of your module.
 
@@ -112,7 +112,7 @@ This class provides a helper method to obtain the Office 365 service information
             });
 
 
-# Get and use a client object #
+## Get and use a client object ##
 
 Finally, you can create a client object. You can find the code that creates and uses the client object in the [MailController](https://github.com/OfficeDev/O365-Android-Connect/blob/master/app/src/main/java/com/microsoft/office365/connect/MailController.java) class.
 
