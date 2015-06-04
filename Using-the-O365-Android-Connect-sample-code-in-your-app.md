@@ -10,11 +10,15 @@ Copy the following line to the [build.gradle](https://github.com/OfficeDev/O365-
 	compile 'com.microsoft.aad', name: 'adal', version: '1.1.2'
 
 
-Include the Office 365 libraries that your app requires.
+Include the Office 365 libraries dependencies that your app requires in your build.gradle file. You can specify the following dependencies:
 
+* Base OData: Include the odata-engine-core and odata-engine-android-impl. All apps that connect to Office 365 require these two dependencies.
+* Discovery: Include the discovery-services dependency below.
+* Mail, calendar, contacts (Exchange): Include outlook-services dependency.
+* Files (OneDrive for Business): Include the sharepoint-services dependency.
 
     // base OData library. Your app requires these two libraries
-	// to use discovery, Outlook, or SharePoint services
+    // to use discovery, Outlook, or SharePoint services
     compile group: 'com.microsoft.services', name: 'odata-engine-core', version: '0.13.0'
     compile group: 'com.microsoft.services', name: 'odata-engine-android-impl', version: '0.13.0', ext:'aar'
 
