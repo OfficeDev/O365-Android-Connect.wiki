@@ -17,6 +17,7 @@ Include the Office 365 libraries dependencies that your app requires in your bui
 * Mail, calendar, contacts (Exchange): Include outlook-services dependency.
 * Files (OneDrive for Business): Include the sharepoint-services dependency.
 
+```
     // base OData library. Your app requires these two libraries
     // to use discovery, Outlook, or SharePoint services
     compile group: 'com.microsoft.services', name: 'odata-engine-core', version: '0.13.0'
@@ -28,6 +29,7 @@ Include the Office 365 libraries dependencies that your app requires in your bui
     compile group: 'com.microsoft.services', name: 'outlook-services', version: '0.13.0'
 	// choose the SharePoint services
     compile group: 'com.microsoft.services', name: 'sharepoint-services', version: '0.13.0'   
+```
 
 ## Request permissions in the app manifest ##
 
