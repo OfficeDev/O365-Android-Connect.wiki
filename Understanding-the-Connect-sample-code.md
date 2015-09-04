@@ -1,4 +1,4 @@
-The Connect sample uses three classes, **AuthenticationController**, **DiscoveryController**, and **MailController** to manage interactions with Office 365. Look at the **AuthenticationController.initialize**, **DiscoveryController.getServiceInfo**, and **MailController.sendMail** methods to see how the SDK objects are used.
+The Connect sample uses three classes, **AuthenticationManager**, **DiscoveryController**, and **MailController** to manage interactions with Office 365. Look at the **AuthenticationManager.connect**, **DiscoveryController.getServiceInfo**, and **MailController.sendMail** methods to see how the SDK objects are used.
 
 The Connect sample tasks include:
 
