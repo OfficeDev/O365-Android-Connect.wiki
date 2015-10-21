@@ -1,0 +1,2 @@
+Explain the disconnect behavior when you use removeAllCookies as opposed to the case when you use removeSessionCookies.
+Use screenshots to show that removeSessionCookies allow users to enter just the password of an account that they have previously used. 
