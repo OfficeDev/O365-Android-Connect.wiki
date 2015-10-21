@@ -1,0 +1,1 @@
+Show the difference between using acquireToken(activity) vs acquireToken(window) (full-screen vs dialog-sized sign in page).
